@@ -18,8 +18,10 @@ The framework includes:
 
 ## Setup Instructions
 
-1. **Download the Repository and navigate to the directory**
+1. **Clone the Repository and navigate to the directory**
    ```bash
+   git clone git@github.com:hiralmodi22/fintech-tests.git # or 
+   git clone https://github.com/hiralmodi22/fintech-tests.git
    cd fintech-test-framework
    ```
 
